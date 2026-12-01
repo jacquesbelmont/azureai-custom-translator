@@ -1,9 +1,13 @@
-# Azure AI Custom Translator Platform
+# Azure AI Custom Translator | Multilingual Translation API
 
 ![Desafio AzureAI da DIO (PT-BR)](https://img.shields.io/badge/Desafio-AzureAI%20da%20DIO-2563EB?style=for-the-badge)
 ![DIO AzureAI Challenge (EN)](https://img.shields.io/badge/Challenge-DIO%20AzureAI-2563EB?style=for-the-badge)
 
-This contains everything you need to run the app locally.
+**Applied AI translation challenge integrating Azure AI Translator, FastAPI, Astro and PostgreSQL.**
+
+The documented workflow supports text, article and batch translation, with optional OpenAI post-editing. This is a DIO coding-challenge project, not a validated production translation service.
+
+[Tech stack](#tech-stack) · [Run locally](#run-locally) · [API](#api) · [Documentation](#documentation)
 
 ## Tech Stack
 
@@ -139,9 +143,9 @@ The frontend includes a Settings panel (`/settings`) that:
 
 For production deployments, do not expose runtime key configuration like this.
 
-## Production / Free Deployment
+## Deployment options
 
-This project is ready to be deployed.
+The repository documents deployment options; current deployment status and production readiness have not been independently verified.
 
 - **Recommended free-tier setup:** Render (backend) + Netlify (frontend) + Neon (Postgres)
 - Deploy guide: [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)
@@ -188,3 +192,9 @@ PostgreSQL initialization:
 
 - `docker-compose.yml` mounts `backend/sql/init/` into Postgres init.
 - `backend/sql/init/001_init.sql` creates `source_texts` and seeds demo rows.
+
+## License and security
+
+No repository-wide license has been confirmed. Use only authorized text and credentials; the runtime configuration endpoint is intended for local demonstrations. External services may incur costs.
+
+[Author: Jacques Belmont](https://github.com/jacquesbelmont).
